@@ -13,14 +13,27 @@ I approach technical education from two perspectives: designing instruction that
 | Funding | Ege University Scientific Research Projects (BAP) |
 | Project number | 17 EĞF 002 |
 | Period | 2017–2019 |
-| Project lead / thesis supervisor | Prof. Dr. Tarık Kışla |
+| Project lead / thesis supervisor | Assoc. Prof. Dr. Tarık Kışla |
 | Researcher / MSc candidate | Gönül Altay |
-| Project team | Gönül Altay and Tarık Kışla |
+| Project team | Tarık Kışla, Gönül Altay and Mustafa Murat İnceoğlu |
 | Setting | Grade 10 vocational and technical secondary education, Information Technologies |
 | Instruction | Eight weeks, 32 lesson periods; theory and practical work |
 | Technologies | Arduino Uno, C#, serial communication, sensors, LEDs, LCD displays and breadboard circuits |
 
 The project resulted in an MSc thesis completed in 2019. The final report was submitted to Ege University's Scientific Research Projects Coordination Unit in September 2019.
+
+## Published research outputs
+
+The instructional design and its assessment instruments were documented separately through international conference contributions and peer-reviewed journal publications.
+
+| Research component | Publication | Access |
+| --- | --- | --- |
+| Course design | Computer Programming with Arduino: Example Course Design (2018), Azerbaijan University conference proceedings, pp. 623–626 | [Full-text proceedings](https://au.edu.az/upload-files/konfrans/davamli_inkisaf_konfrans_materiallari.pdf#page=623) |
+| Programming attitudes | Attitude Scale Towards Computer Programming and Psychometric Properties (2018), *Ege Journal of Education*, 19(2), 559–574 | [DOI: 10.12984/egeefd.485392](https://doi.org/10.12984/egeefd.485392) |
+| Achievement test | Achievement Test Development Study for Fundamentals of Computer Programming (2018), 12th ICITS, pp. 403–404 | [Conference abstract book](https://www.bingol.edu.tr/documents/ICITS2018_abstractBook.pdf#page=403) |
+| Achievement test | Achievement Test Development Study Towards Fundamentals of Computer Programming (2019), *Necatibey Faculty of Education Electronic Journal of Science and Mathematics Education*, 13(2), 680–703 | [DOI: 10.17522/balikesirnef.523595](https://doi.org/10.17522/balikesirnef.523595) |
+
+[Full bibliographic references and relationship to the BAP project](case-studies/arduino-programming/publications.md)
 
 ## Evidence of instructional design and evaluation
 

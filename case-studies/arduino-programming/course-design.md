@@ -36,3 +36,8 @@ This English summary is adapted from Table 3.5 of the final report (thesis pages
 The course followed a structured problem-solving sequence: define the problem, decompose it, identify inputs and outputs, sketch the algorithm, implement and test the solution, then improve it. Collaborative circuit assembly was followed by individual coding work, so students were expected to demonstrate their own understanding rather than merely reproduce a group solution.
 
 Material selection took usability, cost, availability, ease of programming, collaboration and support for creative problem solving into account.
+
+
+## Associated publication
+
+Altay, G., & Kışla, T. (2018). *Computer Programming with Arduino: Example Course Desing* (title spelling as printed). In *Proceedings of the International Conference on Sustainable Development and Actual Problems of Humanitarian Sciences* (pp. 623–626). Azerbaijan University, Baku, Azerbaijan, May 14–15, 2018. [Full text in the official proceedings](https://au.edu.az/upload-files/konfrans/davamli_inkisaf_konfrans_materiallari.pdf#page=623).

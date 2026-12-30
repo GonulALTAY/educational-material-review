@@ -22,13 +22,15 @@ The revised test was piloted with 145 Grade 11 learners. Each question was evalu
 | Mean item difficulty | 0.53 |
 | Mean discrimination index | 0.66 |
 
-These results are reported in the original project; raw responses are not included here.
+These results are reported in the original project and the associated publications. The [2018 ICITS conference abstract](https://www.bingol.edu.tr/documents/ICITS2018_abstractBook.pdf#page=403) and [2019 peer-reviewed achievement-test article](https://doi.org/10.17522/balikesirnef.523595) document the development and validation process. Raw responses are not included here.
 
 ## 3. Attitude-scale development
 
-The project also developed a programming-attitude instrument specifically for high school students. Four experts reviewed an initial pool of 64 statements. Items below the reported content-validity threshold of 0.80 were excluded, resulting in a 21-item scale administered to 214 learners. The reported Cronbach's alpha was 0.80. The researchers examined factor structure and additional validity evidence.
+The project also developed a programming-attitude instrument specifically for high school students. Four experts reviewed an initial pool of 64 statements. The review produced a 21-item five-point response form, administered to 214 learners. Subsequent factor analyses reduced the instrument to its final published 14-item, three-factor form.
 
-The resulting scale addressed willingness to program, belief in programming's usefulness and interest in programming.
+The published study reports Cronbach's alpha of 0.89 for the final scale and 65.71% of variance explained. The report also describes an earlier internal-consistency estimate of 0.80; these two reported figures should not be treated as interchangeable.
+
+The resulting scale addressed willingness to program, belief in programming's usefulness and interest in programming. [Peer-reviewed publication and DOI](https://doi.org/10.12984/egeefd.485392).
 
 ## 4. Technical and pedagogical evaluation during instruction
 
