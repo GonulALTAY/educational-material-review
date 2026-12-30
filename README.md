@@ -13,7 +13,7 @@ I approach technical education from two perspectives: designing instruction that
 | Funding | Ege University Scientific Research Projects (BAP) |
 | Project number | 17 EĞF 002 |
 | Period | 2017–2019 |
-| Project lead / thesis supervisor | Assoc. Prof. Dr. Tarık Kışla |
+| Project lead / thesis supervisor | Prof. Dr. Tarık Kışla |
 | Researcher / MSc candidate | Gönül Altay |
 | Project team | Gönül Altay and Tarık Kışla |
 | Setting | Grade 10 vocational and technical secondary education, Information Technologies |
