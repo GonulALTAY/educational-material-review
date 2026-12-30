@@ -15,7 +15,7 @@ I approach technical education from two perspectives: designing instruction that
 | Period | 2017–2019 |
 | Project lead / thesis supervisor | Assoc. Prof. Dr. Tarık Kışla |
 | Researcher / MSc candidate | Gönül Altay |
-| Project team | Tarık Kışla, Gönül Altay and Mustafa Murat İnceoğlu |
+| Project team | Gönül Altay and Tarık Kışla |
 | Setting | Grade 10 vocational and technical secondary education, Information Technologies |
 | Instruction | Eight weeks, 32 lesson periods; theory and practical work |
 | Technologies | Arduino Uno, C#, serial communication, sensors, LEDs, LCD displays and breadboard circuits |
